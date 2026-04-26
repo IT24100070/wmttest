@@ -29,6 +29,7 @@ const itemSchema = new mongoose.Schema(
     },
     manufacturerCountry : {
       type: String,
+      required: [true, "Category is required"],
       trim: true,
     },
   },
